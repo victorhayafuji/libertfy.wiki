@@ -1,13 +1,24 @@
 # Bem-vindos à página da Libertfy, meu primeiro projeto de Desenvolvimento Web!
 
+Trata-se de um projeto acadêmico, feito em grupo, em conjunto com a SPTech, onde visamos criar um Aplicativo Web para ajudar as pessoas a encontrarem os restaurantes desejados no bairro da Liberdade, e aos restaurantes melhorarem seus serviços com base no feedback dos clientes.
+
 ## Introdução
 
-O bairro da Liberdade é conhecido por abrigar a maior comunidade japonesa no Brasil fora do Japão.
-Estima-se que a região recebe cerca de 20 mil visitas durante os fins de semana.
+O bairro da Liberdade é conhecido por abrigar a maior comunidade japonesa no Brasil fora do Japão. Estima-se que a região recebe cerca de 20 mil visitas durante os fins de semana.
 
-## Justificativa do Projeto
+## Justificativa
 
-Acredita-se que cerca de 50% dos visitantes se sentem um pouco perdidos na região.
-Com base em pesquisas feitas, iniciamos esta plataforma afim de propor novas experiências a todos.
+Com base em pesquisas feitas, iniciamos esta plataforma afim de propor novas experiências a todos. De acordo com os levantamentos de campo, cerca de 50% dos visitantes se sentem um pouco perdidos na região.
 
+## Problemática
+
+Pessoas sentem dificuldades de encontrar restaurantes de acordo com suas expectativas. Visitantes ficam desapontados devido as informações de alguns restaurantes na internet não condizerem com a realidade.
+
+## Solução
+
+Com o propósito de solucionar as dificuldades encontradas, criamos um aplicativo onde os proprietários cadastram e divulgam seus restaurantes para que os usuários do APP possam navegar e procurar os restaurantes que encaixem com a sua vontade.
+
+## Análise de Proto-persona
+
+### Dono do Restaurante
 
