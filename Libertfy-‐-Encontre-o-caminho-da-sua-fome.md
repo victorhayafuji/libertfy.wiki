@@ -22,3 +22,16 @@ Com o propósito de solucionar as dificuldades encontradas, criamos um aplicativ
 
 ### Dono do Restaurante
 
+Analisamos o perfil do Dono do Restaurante, onde as principais características são:
+
+- Possui uma vida corrida
+- Está preocupado com o lucro
+- Busca expandir seu público
+- Anseia por formas de divulgar o seu negócio
+
+Levantamos, também, as maiores dores e necessidades:
+
+- Necessita aumentar o lucro do restaurante
+- Os clientes têm dificuldade para encontrar seu restaurante
+- Divergência nos horários de funcionamento que são divulgados na internet
+- Necessita de uma plataforma que auxilie os clientes para encontrar o seu restaurante
