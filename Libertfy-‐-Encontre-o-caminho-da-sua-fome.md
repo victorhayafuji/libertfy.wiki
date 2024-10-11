@@ -1,4 +1,4 @@
-# Bem-vindos à página da Libertfy, meu primeiro projeto de Desenvolvimento Web!
+# O que é a Libertfy?
 
 Trata-se de um projeto acadêmico, feito em grupo, em conjunto com a SPTech, onde visamos criar um Aplicativo Web para ajudar as pessoas a encontrarem os restaurantes desejados no bairro da Liberdade, e aos restaurantes melhorarem seus serviços com base no feedback dos clientes.
 
