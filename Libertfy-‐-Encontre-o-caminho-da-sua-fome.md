@@ -2,13 +2,13 @@
 
 Trata-se de um projeto acadêmico, desenvolvido em grupo, em conjunto com a SPTech, onde visamos criar um Aplicativo Web para ajudar as pessoas a encontrarem os restaurantes desejados no bairro da Liberdade, e aos restaurantes melhorarem seus serviços com base no feedback dos clientes.
 
-## Introdução
+## Introdução da problemática
 
 O bairro da Liberdade é conhecido por abrigar a maior comunidade japonesa no Brasil fora do Japão. Estima-se que a região recebe cerca de 20 mil visitas durante os fins de semana.
 
 ## Justificativa
 
-Com base em pesquisas feitas, iniciamos esta plataforma afim de propor novas experiências a todos. De acordo com os levantamentos de campo, cerca de 50% dos visitantes se sentem um pouco perdidos na região.
+Com base em pesquisas feitas, iniciamos esta plataforma afim de propor novas experiências a todos e solucionar os problemas dos frequentadores do bairro da Liberdade. De acordo com os levantamentos de campo, onde entrevistamos visitante por visitante da Liberdade, cerca de 50% deles se sentiam um pouco perdidos na região, não sabendo exatamente o que queriam e como encontrar, além de mencionar que vários horários que eram divulgados no Google não condiziam com os reais horários de funcionamento.
 
 ## Problemática
 
@@ -54,3 +54,22 @@ Levantamos, também, as maiores dores e necessidades:
 ## Solução
 
 Com o propósito de solucionar as dificuldades encontradas, criamos um aplicativo onde os proprietários cadastram e divulgam seus restaurantes para que os usuários do APP possam navegar e procurar os restaurantes que encaixem com a sua vontade.
+
+## O aplicativo
+
+
+
+### Estrutura
+
+
+
+### Frontend
+
+
+
+### Backend
+
+
+
+### Banco de Dados
+
